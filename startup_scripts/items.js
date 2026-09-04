@@ -1,14 +1,14 @@
 // 注册物品
 
-// 注册创造模式标签页
-StartupEvents.registry('creative_mode_tab', event => {
-    event.create('culinary_journey')
-        .displayName(Component.translatable('itemGroup.culinary_journey'))
-        .icon(() => Item.of('culinary_journey:culinary_journey_icon'))
+// 修改 KubeJS 的创造模式标签页
+StartupEvents.modifyCreativeTab('kubejs:tab', event => {
+    event.icon = Item.of('culinary_journey:tcj_icon')
+    event.displayName = Component.translatable('itemGroup.culinary_journey')
+    event.remove(Ingredient.of('culinary_journey:tcj_icon'))
 })
 
 // 注册占位图标物品
 StartupEvents.registry('item', event => {
-    event.create('culinary_journey_icon')
-        .texture('farmersdelight:item/tomato')
+    event.create('culinary_journey:tcj_icon')
+        .texture('culinary_journey:item/tcj')
 })
