@@ -1,6 +1,7 @@
 # test
 *.bat
 *.cjs
+jar/
 
 # IDE
 .*/
