@@ -1,5 +1,14 @@
-// OEI - 物品统一
+/**
+ * OEI（One Entity/Item）模组：将多个模组中的同类作物/种子统一替换为指定的标准物品
+ *
+ * @file oei.js
+ * @module oei
+ */
 
+/**
+ * 在高优先级数据阶段注入 OEI 物品替换表。
+ * @param {Internal.HighPriorityDataEvent_} event - KubeJS 高优先级数据事件对象
+ */
 ServerEvents.highPriorityData(event => {
     event.addJson("oei:replacements/main.json", [
         // 番茄
